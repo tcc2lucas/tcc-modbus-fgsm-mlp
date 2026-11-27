@@ -55,10 +55,6 @@ TensorFlow), em CPU, com semente de aleatoriedade fixada em 42.
 
 Features: Function Code, Starting Address, Quantity/Value e Inter-arrival Time.
 
-## Notebook no Kaggle
-
-Versão executável: [link do Kaggle aqui]
-
 ## Observação sobre o uso de IA
 
 Os scripts de apoio foram desenvolvidos com auxílio de ferramentas de
