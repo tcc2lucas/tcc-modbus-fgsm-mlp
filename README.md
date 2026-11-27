@@ -5,6 +5,7 @@ Segurança da Informação da Universidade do Vale do Rio dos Sinos (UNISINOS), 
 
 Autor: Lucas Andres Soudheir
 Orientador: Prof. Dr. Luciano Ignaczak
+Orientador: Prof. Dr. Daniel Stefani Marcon
 
 ## Resumo
 
@@ -18,11 +19,10 @@ avaliação, os scripts e os arquivos de configuração do ambiente.
 ## Estrutura do repositório
 
 - `dados/`: conjuntos de treino e teste em CSV.
-- `notebook/`: notebook de pré-processamento, treino do MLP, ataque FGSM e avaliação.
+- `notebooks/`: notebook de pré-processamento, treino do MLP, ataque FGSM e avaliação.
 - `scripts/`: extração de features do PCAP, reconstrução e reenvio com Scapy, e estação de engenharia.
 - `ambiente/`: configuração do servidor Modbus, do ScadaBR e do espelhamento de porta.
 - `capturas/`: captura de tráfego usada no experimento.
-- `docs/`: versões do ambiente.
 
 ## Ambiente
 
