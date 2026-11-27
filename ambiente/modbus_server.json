@@ -1,0 +1,55 @@
+{
+"server": {
+  "listenerAddress": "0.0.0.0",
+  "listenerPort": 502,
+  "protocol": "TCP",
+  "tlsParams": {
+    "description": "path to certificate and private key to enable tls",
+    "privateKey": null,
+    "certificate": null
+    },
+  "logging": {
+    "format": "%(asctime)-15s %(threadName)-15s  %(levelname)-8s %(module)-15s:%(lineno)-8s %(message)s",
+    "logLevel": "INFO"
+    }
+  },
+"registers": {
+  "description": "initial values for the register types",
+  "zeroMode": false,
+  "initializeUndefinedRegisters": true,
+  "discreteInput": {
+    "1": true,
+    "2": false,
+    "3": true,
+    "4": false,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true
+   
+  },
+  "coils": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": false,
+    "5": true,
+    "6": false,
+    "7": false,
+    "8": true
+
+  },
+  "holdingRegister": {
+    "1": 40000,
+    "2": "0xCC02",
+    "3": 41000,
+    "4": "0xCC04"
+  },
+  "inputRegister": {
+    "1": "0xDD01",
+    "2": 50000,
+    "3": "0xDD03",
+    "4": 51000
+    }
+  }
+}
